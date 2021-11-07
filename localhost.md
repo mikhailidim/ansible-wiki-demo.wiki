@@ -1,6 +1,6 @@
 # OCI Instance Metadata 
 
-Last Updated: **2021-11-07T13:44:32Z**
+Last Updated: **2021-11-07T13:48:00Z**
 
 
 Inventory Name: **localhost**
