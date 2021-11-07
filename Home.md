@@ -4,7 +4,6 @@
 </div>
 This repository is an example of a blog post <a href="https://chronicler.tech/ansible-simple-reports">Ansible Simple Reports</a>
 
-
-Metadata for OCI instances:
+## Metadata for OCI instances:
 * [localhost](./localhost)
 
